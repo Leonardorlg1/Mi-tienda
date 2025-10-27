@@ -1,0 +1,16 @@
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color:beige;
+    font-size: 30px;
+}
+
+.contenedor {
+  color: white; /* Letras blancas */
+  border: 2px solid transparent; /* Borde transparente */
+  padding: 20px;
+  font-size: 40px;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.5); /* Fondo semitransparente opcional */
+  width: fit-content;
+  margin: 50px auto;
+  border-radius: 10px;
+}

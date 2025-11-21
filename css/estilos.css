@@ -1,0 +1,28 @@
+.banner-superior {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #d4f4d2; /* verde suave */
+  padding: 15px 20px;
+  border-bottom: 2px solid #a0dca0;
+}
+
+.seccion-banner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 160px;
+}
+
+.seccion-banner img {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 8px;
+}
+
+.seccion-banner span {
+  font-size: 14px;
+  color: #333;
+  font-weight: bold;
+}
